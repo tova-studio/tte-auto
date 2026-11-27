@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-11-27T01:23:02.934Z",
+  "slug": "tteauto",
+  "name": "TTE Auto",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433792347",
+    "email": "info@tteauto.co.nz",
+    "address": "Unit 4 Lincoln Lane, 388 Lincoln Road, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/103497704515912"
+  },
+  "about": {
+    "overview": "\"For over 24 years, we've been dedicated to serving the Christchurch Taxi industry from our current location. We've consistently offered installation services, sales, and servicing solutions while continuously evolving to meet the changing needs of our customers. Our commitment to innovation is evident through the introduction of pioneering technologies, such as the first digital camera in a New Zealand taxi, and the implementation of eftpos and taxi camera installations across our entire fleet.",
+    "tagline": "TTE Auto",
+    "services": [
+      "Automotive Specialist",
+      "Automotive Servicing",
+      "Automotive installation",
+      "Parts",
+      "Call us now +64 33792347",
+      "Automotive Service and repair"
+    ]
+  },
+  "before": {
+    "url": "http://tteauto.co.nz/",
+    "domain": "tteauto.co.nz",
+    "finalUrl": "https://sites.google.com/tteauto.co.nz/tteauto",
+    "title": "TTE Auto",
+    "pages": 11,
+    "score": 45,
+    "assessedAt": "2026-11-26T13:11:42.279Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "weak-title",
+        "title": "Weak or missing page title",
+        "evidence": "Title is just \"TTE Auto\"."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "5 of 5 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/tte-auto/",
+    "repoUrl": "https://github.com/tova-studio/tte-auto",
+    "generator": "claude",
+    "accent": "#4a86e8",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-11-27T01:23:02.934Z"
+  }
+}
